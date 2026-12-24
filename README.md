@@ -2,6 +2,17 @@
 
 Jednoduchý sešit na poznámky pro **Mac a Windows**. Poznámky jsou obyčejné soubory `.md` ve složce *Dokumenty › Poznámky*, takže o nic nepřijdeš a otevřeš je i v Obsidianu nebo jiném editoru.
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="docs/snimky/dark.webp">
+<img src="docs/snimky/light.webp" width="100%" alt="Poznámka se vzorcem, kresbou, obsahem a zpětnými odkazy">
+</picture>
+
+| Kreslení do poznámky | Zkoušení z otázek |
+| --- | --- |
+| ![Kreslicí plátno s listem a sluncem](docs/snimky/draw.webp) | ![Otázka s odpovědí a tlačítky Umím a Neumím](docs/snimky/quiz.webp) |
+
+Poznámky na snímcích jsou ukázkové.
+
 ## Stažení
 
 Nejnovější verze je v [Releases](https://github.com/hrabafh-debug/zapisnik/releases/latest):
