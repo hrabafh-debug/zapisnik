@@ -4,7 +4,7 @@ Jednoduchý sešit na poznámky pro **Mac a Windows**. Poznámky jsou obyčejné
 
 ## Stažení
 
-Nejnovější verze je v [Releases](https://github.com/WertexDigital/zapisnik/releases/latest):
+Nejnovější verze je v [Releases](https://github.com/hrabafh-debug/zapisnik/releases/latest):
 
 - **Mac:** `Zapisnik_…_universal.dmg` – otevři a přetáhni Zápisník do Aplikací.
   Aplikace není podepsaná u Applu, takže při prvním spuštění: *Nastavení systému › Soukromí a zabezpečení › Přesto otevřít*.

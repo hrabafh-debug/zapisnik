@@ -23,4 +23,4 @@ git add -A
 git commit -m "Verze $V"
 git tag "v$V"
 git push origin HEAD "v$V"
-echo "Hotovo – sestavení sleduj na: https://github.com/WertexDigital/zapisnik/actions"
+echo "Hotovo – sestavení sleduj na: https://github.com/hrabafh-debug/zapisnik/actions"

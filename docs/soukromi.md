@@ -30,4 +30,4 @@ Poznámky smažeš v aplikaci nebo v aplikaci Soubory. Odinstalováním zmizí n
 
 ## Kontakt
 
-S dotazem se ozvi přes stránku podpory: [github.com/WertexDigital/zapisnik/blob/main/docs/podpora.md](https://github.com/WertexDigital/zapisnik/blob/main/docs/podpora.md)
+S dotazem se ozvi přes stránku podpory: [github.com/hrabafh-debug/zapisnik/blob/main/docs/podpora.md](https://github.com/hrabafh-debug/zapisnik/blob/main/docs/podpora.md)

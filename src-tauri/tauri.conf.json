@@ -63,7 +63,7 @@
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEE5OUY3NjBEQUEzQkFGNkIKUldScnJ6dXFEWGFmcVJ3L1E0aEhiNTUxamNyYjR6V0Nqd3hQSnFRYVlueFpndjkxbG1IbXoraUIK",
       "endpoints": [
-        "https://github.com/WertexDigital/zapisnik/releases/latest/download/latest.json"
+        "https://github.com/hrabafh-debug/zapisnik/releases/latest/download/latest.json"
       ],
       "windows": {
         "installMode": "passive"

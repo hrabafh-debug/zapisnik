@@ -2,7 +2,7 @@
 
 ## Napiš mi
 
-Chybu, dotaz nebo nápad pošli přes [nové hlášení na GitHubu](https://github.com/WertexDigital/zapisnik/issues/new). Pomůže, když napíšeš model zařízení, verzi iOS a co se dělo, než se chyba objevila. Hlášení jsou veřejná, nepiš do nich nic osobního.
+Chybu, dotaz nebo nápad pošli přes [nové hlášení na GitHubu](https://github.com/hrabafh-debug/zapisnik/issues/new). Pomůže, když napíšeš model zařízení, verzi iOS a co se dělo, než se chyba objevila. Hlášení jsou veřejná, nepiš do nich nic osobního.
 
 ## Časté otázky
 
